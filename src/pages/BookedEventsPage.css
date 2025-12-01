@@ -1,0 +1,14 @@
+.booking{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    padding-left: 20px;
+    width: 300px;
+}
+
+.booking-container{
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    padding-top: 20px;
+}

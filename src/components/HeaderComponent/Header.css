@@ -1,0 +1,31 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+    color: #ffffff;
+    font-family: sans-serif;
+    width: 100%;
+
+}
+
+.navbar-center{
+    display: flex;
+    gap: 20px;
+}
+
+.title{
+    font-style: italic;
+}
+.links:hover{
+   cursor: pointer; 
+   color: #d9d1e2;  
+}
+
+.navbar-right:hover{
+    cursor: pointer;
+}
+.navbar-right{
+    display: flex;
+    gap: 7px;
+}

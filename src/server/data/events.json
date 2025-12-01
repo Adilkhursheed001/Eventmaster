@@ -1,0 +1,38 @@
+[
+  {  
+    "id": "1",
+     "headline": "WICKED The Musical",
+    "body": "See the full story live on stage",
+    "url": "https://www.ticketmaster.com/wicked-ny-tickets/artist/965961?ac_link=remads_wicked",
+    "imageUrl": "https://s3.us-east-1.amazonaws.com/prd3318.tmp-digital-assets.prod.us-east-1.tmaws/assets/Wicked-1440x450.jpg",
+    "venue": "Mumbai Stadium",
+    "availableDates": ["2026-01-05", "2026-01-06"],
+    "seats": [
+    { "seatNumber": "A1", "isBooked": false },
+    { "seatNumber": "A2", "isBooked": false },
+     { "seatNumber": "A3", "isBooked": false },
+      { "seatNumber": "A4", "isBooked": false },
+       { "seatNumber": "A5", "isBooked": false },
+        { "seatNumber": "A6", "isBooked": false }
+  ],
+    "price": 599
+  },
+  {
+     "id": "2",
+     "headline": "Your Ultimate Comedy Guide",
+    "body": "Discover can’t-miss comedy shows and more",
+    "url": "https://shops.ticketmasterpartners.com/comedy?utm_source=hero&utm_campaign=comedyguide",
+    "imageUrl": "https://s3.us-east-1.amazonaws.com/prd3318.tmp-digital-assets.prod.us-east-1.tmaws/assets/ComedyGuide_720x405.jpg",
+    "venue": "Bangalore Convention Center",
+    "availableDates": ["2026-02-10", "2026-02-12"],
+     "seats": [
+    { "seatNumber": "A1", "isBooked": false },
+    { "seatNumber": "A2", "isBooked": false },
+     { "seatNumber": "A3", "isBooked": false },
+      { "seatNumber": "A4", "isBooked": false },
+       { "seatNumber": "A5", "isBooked": false },
+        { "seatNumber": "A6", "isBooked": false }
+  ],
+    "price": 999
+  }
+]
